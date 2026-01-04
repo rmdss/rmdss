@@ -1,16 +1,17 @@
-## Hi there 👋
+# Manahara Dissanayake
 
-<!--
-**rmdss/rmdss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👋 About Me
 
-Here are some ideas to get you started:
+I am a software engineer with practical experience in **Python, AI, and Data Science**, focused on building meaningful, real-world projects. My work involves experimenting with **machine learning models, LLMs, data analysis, and backend systems**, while strengthening my foundation in **data structures and algorithms**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 Research Interests
+- Big Data Analytics
+- Agentic AI
+- Natural Language Processing 
+
+### 🛠️ Tech Stack
+Python | Java | C# | ML | Data Science | Tableau | SQL | Mongo Db | AWS
+
+Follow me on [Linkedin](https://www.linkedin.com/in/manaharadissanayake/) 
+
+Follow me on https://medium.com/@manaharadissanayake
